@@ -1,0 +1,1389 @@
+[2026-12-03 10:59:38.709] [../src/provider.c:1821] OSSL_provider_init(): Starting provider pkcs11-provider 1.2
+[2026-12-03 10:59:38.709] [../src/provider.c:1851] OSSL_provider_init(): Provided config params:
+[2026-12-03 10:59:38.709] [../src/provider.c:1861] OSSL_provider_init():   pkcs11-module-path: /usr/lib/softhsm/libsofthsm2.so
+[2026-12-03 10:59:38.709] [../src/provider.c:1861] OSSL_provider_init():   pkcs11-module-init-args: [none]
+[2026-12-03 10:59:38.709] [../src/provider.c:1861] OSSL_provider_init():   pkcs11-module-token-pin: [****]
+[2026-12-03 10:59:38.709] [../src/provider.c:1861] OSSL_provider_init():   pkcs11-module-allow-export: [none]
+[2026-12-03 10:59:38.709] [../src/provider.c:1861] OSSL_provider_init():   pkcs11-module-login-behavior: [none]
+[2026-12-03 10:59:38.709] [../src/provider.c:1861] OSSL_provider_init():   pkcs11-module-load-behavior: [none]
+[2026-12-03 10:59:38.709] [../src/provider.c:1861] OSSL_provider_init():   pkcs11-module-cache-pins: [none]
+[2026-12-03 10:59:38.709] [../src/provider.c:1861] OSSL_provider_init():   pkcs11-module-cache-keys: [none]
+[2026-12-03 10:59:38.709] [../src/provider.c:1861] OSSL_provider_init():   pkcs11-module-quirks: [none]
+[2026-12-03 10:59:38.709] [../src/provider.c:1861] OSSL_provider_init():   pkcs11-module-cache-sessions: [none]
+[2026-12-03 10:59:38.709] [../src/provider.c:1861] OSSL_provider_init():   pkcs11-module-encode-provider-uri-to-pem: [none]
+[2026-12-03 10:59:38.709] [../src/provider.c:1861] OSSL_provider_init():   pkcs11-module-block-operations: [none]
+[2026-12-03 10:59:38.709] [../src/provider.c:1861] OSSL_provider_init():   pkcs11-module-assume-fips: [none]
+[2026-12-03 10:59:38.709] [../src/provider.c:1880] OSSL_provider_init(): PIN not available
+[2026-12-03 10:59:38.709] [../src/provider.c:1894] OSSL_provider_init(): Export allowed
+[2026-12-03 10:59:38.709] [../src/provider.c:1913] OSSL_provider_init(): Login behavior: auto
+[2026-12-03 10:59:38.709] [../src/provider.c:1930] OSSL_provider_init(): PINs will not be cached
+[2026-12-03 10:59:38.709] [../src/provider.c:1947] OSSL_provider_init(): Key caching: in session object
+[2026-12-03 10:59:38.709] [../src/provider.c:2002] OSSL_provider_init(): No quirks
+[2026-12-03 10:59:38.709] [../src/provider.c:2021] OSSL_provider_init(): Cache Sessions: 5
+[2026-12-03 10:59:38.709] [../src/provider.c:2029] OSSL_provider_init(): Assuming FIPS token is not used
+[2026-12-03 10:59:38.709] [../src/provider.c:2038] OSSL_provider_init(): PK11-URI will not be written instead of PrivateKeyInfo
+[2026-12-03 10:59:38.709] [../src/provider.c:2080] OSSL_provider_init(): Blocked Operations: None
+[2026-12-03 10:59:38.709] [../src/provider.c:2103] OSSL_provider_init(): Load behavior: default
+[2026-12-03 10:59:38.710] [../src/store.c:276] p11prov_store_open(): object open (0x57a4aaef9d90, pkcs11:token=scratch?pin-source=file:/home/maxitac/Documents/PKI/pki-lab/secrets/scratch.pin)
+[2026-12-03 10:59:38.710] [../src/interface.c:333] p11prov_module_init(): PKCS#11: Initializing the module: /usr/lib/softhsm/libsofthsm2.so
+[2026-12-03 10:59:38.712] [../src/interface.c:214] p11prov_interface_init(): C_GetInterface() not available. Falling back to C_GetFunctionList(): /usr/lib/softhsm/libsofthsm2.so: undefined symbol: C_GetInterface
+[2026-12-03 10:59:38.712] [../src/interface.c:121] populate_interface(): Populating Interfaces with 'Internal defaults', version 2.40
+[2026-12-03 10:59:38.712] [../src/interface.gen.c:20] p11prov_Initialize(): Calling C_Initialize
+[2026-12-03 10:59:38.713] [../src/interface.gen.c:74] p11prov_GetInfo(): Calling C_GetInfo
+[2026-12-03 10:59:38.713] [../src/interface.c:363] p11prov_module_init(): Module Info: ck_ver:2.40 lib: 'SoftHSM' 'Implementation of PKCS11' ver:2.6
+[2026-12-03 10:59:38.713] [../src/interface.gen.c:159] p11prov_GetSlotList(): Calling C_GetSlotList
+[2026-12-03 10:59:38.713] [../src/interface.gen.c:159] p11prov_GetSlotList(): Calling C_GetSlotList
+[2026-12-03 10:59:38.713] [../src/interface.gen.c:187] p11prov_GetSlotInfo(): Calling C_GetSlotInfo
+[2026-12-03 10:59:38.713] [../src/interface.gen.c:215] p11prov_GetTokenInfo(): Calling C_GetTokenInfo
+[2026-12-03 10:59:38.714] [../src/session.c:126] p11prov_session_pool_init(): Creating new session pool
+[2026-12-03 10:59:38.714] [../src/provider.c:636] p11prov_ctx_cache_sessions(): cache_sessions = 5
+[2026-12-03 10:59:38.714] [../src/session.c:153] p11prov_session_pool_init(): New session pool 0x57a4aaf5cd10 created
+[2026-12-03 10:59:38.714] [../src/obj/pool.c:24] p11prov_obj_pool_init(): Creating new object pool
+[2026-12-03 10:59:38.714] [../src/obj/pool.c:39] p11prov_obj_pool_init(): New object pool 0x57a4aaf5cd70 created
+[2026-12-03 10:59:38.714] [../src/interface.gen.c:244] p11prov_GetMechanismList(): Calling C_GetMechanismList
+[2026-12-03 10:59:38.714] [../src/slot.c:104] get_slot_mechanisms(): Slot(1013443051) mechs found: 70
+[2026-12-03 10:59:38.714] [../src/interface.gen.c:244] p11prov_GetMechanismList(): Calling C_GetMechanismList
+[2026-12-03 10:59:38.714] [../src/slot.c:245] p11prov_init_slots(): Slot(1013443051) set as a default slot
+[2026-12-03 10:59:38.714] Slot Info:
+  ID: 1013443051
+  Description:      [SoftHSM slot ID 0x3c67e9eb]
+  Manufacturer ID:  [SoftHSM project]
+  Flags (0x000001):
+
+[2026-12-03 10:59:38.714]     CKF_TOKEN_PRESENT         (0x000001)
+[2026-12-03 10:59:38.714]   Hardware Version: 2.6
+  Firmware Version: 2.6
+
+[2026-12-03 10:59:38.714] Token Info:
+  Label:            [scratch]
+  Manufacturer ID:  [SoftHSM project]
+  Model:            [SoftHSM v2]
+  Serial Number:    [420bd4543c67e9eb]
+  Flags (0x00042d):
+
+[2026-12-03 10:59:38.714]     CKF_RNG                             (0x000001)
+[2026-12-03 10:59:38.714]     CKF_LOGIN_REQUIRED                  (0x000004)
+[2026-12-03 10:59:38.714]     CKF_USER_PIN_INITIALIZED            (0x000008)
+[2026-12-03 10:59:38.714]     CKF_RESTORE_KEY_NOT_NEEDED          (0x000020)
+[2026-12-03 10:59:38.714]     CKF_TOKEN_INITIALIZED               (0x000400)
+[2026-12-03 10:59:38.714]   Session Count      Max:   0  Current: 18446744073709551615
+  R/W Session Count  Max:   0  Current: 18446744073709551615
+  Pin Len Range: 4-255
+  Public  Memory  Total: 18446744073709551615  Free: 18446744073709551615
+  Private Memory  Total: 18446744073709551615  Free: 18446744073709551615
+  Hardware Version: 2.6
+  Firmware Version: 2.6
+  UTC Time: [2026120307593800]
+
+[2026-12-03 10:59:38.714] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.723] Mechanism Info:
+  name: CKM_AES_CBC (4226):
+  min key length: 16
+  max key length: 32
+  flags (0x020300):
+
+[2026-12-03 10:59:38.723]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.723]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.723]     CKF_WRAP                  (0x020000)
+[2026-12-03 10:59:38.723] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.723] Mechanism Info:
+  name: CKM_AES_CBC_ENCRYPT_DATA (4357):
+  min key length: 0
+  max key length: 0
+  flags (0x080000):
+
+[2026-12-03 10:59:38.723]     CKF_DERIVE                (0x080000)
+[2026-12-03 10:59:38.723] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.723] Mechanism Info:
+  name: CKM_AES_CBC_PAD (4229):
+  min key length: 16
+  max key length: 32
+  flags (0x000300):
+
+[2026-12-03 10:59:38.723]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.723]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.723] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.723] Mechanism Info:
+  name: CKM_AES_CMAC (4234):
+  min key length: 16
+  max key length: 32
+  flags (0x002800):
+
+[2026-12-03 10:59:38.723]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.723]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.723] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.723] Mechanism Info:
+  name: CKM_AES_CTR (4230):
+  min key length: 16
+  max key length: 32
+  flags (0x000300):
+
+[2026-12-03 10:59:38.723]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.723]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.723] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.723] Mechanism Info:
+  name: CKM_AES_ECB (4225):
+  min key length: 16
+  max key length: 32
+  flags (0x000300):
+
+[2026-12-03 10:59:38.723]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.723]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.723] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.723] Mechanism Info:
+  name: CKM_AES_ECB_ENCRYPT_DATA (4356):
+  min key length: 0
+  max key length: 0
+  flags (0x080000):
+
+[2026-12-03 10:59:38.723]     CKF_DERIVE                (0x080000)
+[2026-12-03 10:59:38.723] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.723] Mechanism Info:
+  name: CKM_AES_GCM (4231):
+  min key length: 16
+  max key length: 32
+  flags (0x000300):
+
+[2026-12-03 10:59:38.723]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.723]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.723] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.723] Mechanism Info:
+  name: CKM_AES_KEY_GEN (4224):
+  min key length: 16
+  max key length: 32
+  flags (0x008000):
+
+[2026-12-03 10:59:38.723]     CKF_GENERATE              (0x008000)
+[2026-12-03 10:59:38.723] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.723] Mechanism Info:
+  name: CKM_AES_KEY_WRAP (8457):
+  min key length: 16
+  max key length: 2147483648
+  flags (0x060000):
+
+[2026-12-03 10:59:38.723]     CKF_WRAP                  (0x020000)
+[2026-12-03 10:59:38.723]     CKF_UNWRAP                (0x040000)
+[2026-12-03 10:59:38.723] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.723] Mechanism Info:
+  name: CKM_AES_KEY_WRAP_PAD (8458):
+  min key length: 1
+  max key length: 2147483648
+  flags (0x060000):
+
+[2026-12-03 10:59:38.723]     CKF_WRAP                  (0x020000)
+[2026-12-03 10:59:38.723]     CKF_UNWRAP                (0x040000)
+[2026-12-03 10:59:38.723] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.723] Mechanism Info:
+  name: CKM_DES2_KEY_GEN (304):
+  min key length: 0
+  max key length: 0
+  flags (0x008000):
+
+[2026-12-03 10:59:38.723]     CKF_GENERATE              (0x008000)
+[2026-12-03 10:59:38.723] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.723] Mechanism Info:
+  name: CKM_DES3_CBC (307):
+  min key length: 0
+  max key length: 0
+  flags (0x020300):
+
+[2026-12-03 10:59:38.723]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.723]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.723]     CKF_WRAP                  (0x020000)
+[2026-12-03 10:59:38.723] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.723] Mechanism Info:
+  name: CKM_DES3_CBC_ENCRYPT_DATA (4355):
+  min key length: 0
+  max key length: 0
+  flags (0x080000):
+
+[2026-12-03 10:59:38.723]     CKF_DERIVE                (0x080000)
+[2026-12-03 10:59:38.723] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.723] Mechanism Info:
+  name: CKM_DES3_CBC_PAD (310):
+  min key length: 0
+  max key length: 0
+  flags (0x000300):
+
+[2026-12-03 10:59:38.723]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.723]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.723] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.723] Mechanism Info:
+  name: CKM_DES3_CMAC (312):
+  min key length: 0
+  max key length: 0
+  flags (0x002800):
+
+[2026-12-03 10:59:38.723]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.723]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.723] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.723] Mechanism Info:
+  name: CKM_DES3_ECB (306):
+  min key length: 0
+  max key length: 0
+  flags (0x000300):
+
+[2026-12-03 10:59:38.723]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.723]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.723] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.723] Mechanism Info:
+  name: CKM_DES3_ECB_ENCRYPT_DATA (4354):
+  min key length: 0
+  max key length: 0
+  flags (0x080000):
+
+[2026-12-03 10:59:38.723]     CKF_DERIVE                (0x080000)
+[2026-12-03 10:59:38.723] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.723] Mechanism Info:
+  name: CKM_DES3_KEY_GEN (305):
+  min key length: 0
+  max key length: 0
+  flags (0x008000):
+
+[2026-12-03 10:59:38.723]     CKF_GENERATE              (0x008000)
+[2026-12-03 10:59:38.723] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.723] Mechanism Info:
+  name: CKM_DES_CBC (290):
+  min key length: 0
+  max key length: 0
+  flags (0x020300):
+
+[2026-12-03 10:59:38.723]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.723]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.723]     CKF_WRAP                  (0x020000)
+[2026-12-03 10:59:38.723] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.723] Mechanism Info:
+  name: CKM_DES_CBC_ENCRYPT_DATA (4353):
+  min key length: 0
+  max key length: 0
+  flags (0x080000):
+
+[2026-12-03 10:59:38.723]     CKF_DERIVE                (0x080000)
+[2026-12-03 10:59:38.723] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.723] Mechanism Info:
+  name: CKM_DES_CBC_PAD (293):
+  min key length: 0
+  max key length: 0
+  flags (0x020300):
+
+[2026-12-03 10:59:38.723]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.723]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.723]     CKF_WRAP                  (0x020000)
+[2026-12-03 10:59:38.723] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.723] Mechanism Info:
+  name: CKM_DES_ECB (289):
+  min key length: 0
+  max key length: 0
+  flags (0x020300):
+
+[2026-12-03 10:59:38.723]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.723]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.723]     CKF_WRAP                  (0x020000)
+[2026-12-03 10:59:38.723] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.723] Mechanism Info:
+  name: CKM_DES_ECB_ENCRYPT_DATA (4352):
+  min key length: 0
+  max key length: 0
+  flags (0x080000):
+
+[2026-12-03 10:59:38.723]     CKF_DERIVE                (0x080000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_DES_KEY_GEN (288):
+  min key length: 0
+  max key length: 0
+  flags (0x008000):
+
+[2026-12-03 10:59:38.724]     CKF_GENERATE              (0x008000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_DH_PKCS_DERIVE (33):
+  min key length: 512
+  max key length: 10000
+  flags (0x080000):
+
+[2026-12-03 10:59:38.724]     CKF_DERIVE                (0x080000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_DH_PKCS_KEY_PAIR_GEN (32):
+  min key length: 512
+  max key length: 10000
+  flags (0x010000):
+
+[2026-12-03 10:59:38.724]     CKF_GENERATE_KEY_PAIR     (0x010000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_DH_PKCS_PARAMETER_GEN (8193):
+  min key length: 512
+  max key length: 10000
+  flags (0x008000):
+
+[2026-12-03 10:59:38.724]     CKF_GENERATE              (0x008000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_DSA (17):
+  min key length: 512
+  max key length: 1024
+  flags (0x002800):
+
+[2026-12-03 10:59:38.724]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.724]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_DSA_KEY_PAIR_GEN (16):
+  min key length: 512
+  max key length: 1024
+  flags (0x010000):
+
+[2026-12-03 10:59:38.724]     CKF_GENERATE_KEY_PAIR     (0x010000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_DSA_PARAMETER_GEN (8192):
+  min key length: 512
+  max key length: 1024
+  flags (0x008000):
+
+[2026-12-03 10:59:38.724]     CKF_GENERATE              (0x008000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_DSA_SHA1 (18):
+  min key length: 512
+  max key length: 1024
+  flags (0x002800):
+
+[2026-12-03 10:59:38.724]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.724]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_DSA_SHA224 (19):
+  min key length: 512
+  max key length: 1024
+  flags (0x002800):
+
+[2026-12-03 10:59:38.724]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.724]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_DSA_SHA256 (20):
+  min key length: 512
+  max key length: 1024
+  flags (0x002800):
+
+[2026-12-03 10:59:38.724]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.724]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_DSA_SHA384 (21):
+  min key length: 512
+  max key length: 1024
+  flags (0x002800):
+
+[2026-12-03 10:59:38.724]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.724]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_DSA_SHA512 (22):
+  min key length: 512
+  max key length: 1024
+  flags (0x002800):
+
+[2026-12-03 10:59:38.724]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.724]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_ECDH1_DERIVE (4176):
+  min key length: 112
+  max key length: 521
+  flags (0x080000):
+
+[2026-12-03 10:59:38.724]     CKF_DERIVE                (0x080000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_ECDSA (4161):
+  min key length: 112
+  max key length: 521
+  flags (0x1902800):
+
+[2026-12-03 10:59:38.724]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.724]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.724]     CKF_EC_F_P                (0x100000)
+[2026-12-03 10:59:38.724]     CKF_EC_OID                (0x800000)
+[2026-12-03 10:59:38.724]     CKF_EC_UNCOMPRESS         (0x1000000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_EC_EDWARDS_KEY_PAIR_GEN (4181):
+  min key length: 256
+  max key length: 456
+  flags (0x010000):
+
+[2026-12-03 10:59:38.724]     CKF_GENERATE_KEY_PAIR     (0x010000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_EC_KEY_PAIR_GEN (4160):
+  min key length: 112
+  max key length: 521
+  flags (0x1910000):
+
+[2026-12-03 10:59:38.724]     CKF_GENERATE_KEY_PAIR     (0x010000)
+[2026-12-03 10:59:38.724]     CKF_EC_F_P                (0x100000)
+[2026-12-03 10:59:38.724]     CKF_EC_OID                (0x800000)
+[2026-12-03 10:59:38.724]     CKF_EC_UNCOMPRESS         (0x1000000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_EDDSA (4183):
+  min key length: 256
+  max key length: 456
+  flags (0x002800):
+
+[2026-12-03 10:59:38.724]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.724]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_GENERIC_SECRET_KEY_GEN (848):
+  min key length: 1
+  max key length: 2147483648
+  flags (0x008000):
+
+[2026-12-03 10:59:38.724]     CKF_GENERATE              (0x008000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_MD5 (528):
+  min key length: 0
+  max key length: 0
+  flags (0x000400):
+
+[2026-12-03 10:59:38.724]     CKF_DIGEST                (0x000400)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_MD5_HMAC (529):
+  min key length: 16
+  max key length: 512
+  flags (0x002800):
+
+[2026-12-03 10:59:38.724]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.724]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_MD5_RSA_PKCS (5):
+  min key length: 512
+  max key length: 16384
+  flags (0x002800):
+
+[2026-12-03 10:59:38.724]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.724]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_RSA_PKCS (1):
+  min key length: 512
+  max key length: 16384
+  flags (0x062b00):
+
+[2026-12-03 10:59:38.724]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.724]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.724]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.724]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.724]     CKF_WRAP                  (0x020000)
+[2026-12-03 10:59:38.724]     CKF_UNWRAP                (0x040000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_RSA_PKCS_KEY_PAIR_GEN (0):
+  min key length: 512
+  max key length: 16384
+  flags (0x010000):
+
+[2026-12-03 10:59:38.724]     CKF_GENERATE_KEY_PAIR     (0x010000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_RSA_PKCS_OAEP (9):
+  min key length: 512
+  max key length: 16384
+  flags (0x060300):
+
+[2026-12-03 10:59:38.724]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.724]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.724]     CKF_WRAP                  (0x020000)
+[2026-12-03 10:59:38.724]     CKF_UNWRAP                (0x040000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_RSA_PKCS_PSS (13):
+  min key length: 512
+  max key length: 16384
+  flags (0x002800):
+
+[2026-12-03 10:59:38.724]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.724]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_RSA_X_509 (3):
+  min key length: 512
+  max key length: 16384
+  flags (0x002b00):
+
+[2026-12-03 10:59:38.724]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.724]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.724]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.724]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_SHA1_RSA_PKCS (6):
+  min key length: 512
+  max key length: 16384
+  flags (0x002800):
+
+[2026-12-03 10:59:38.724]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.724]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_SHA1_RSA_PKCS_PSS (14):
+  min key length: 512
+  max key length: 16384
+  flags (0x002800):
+
+[2026-12-03 10:59:38.724]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.724]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_SHA224 (597):
+  min key length: 0
+  max key length: 0
+  flags (0x000400):
+
+[2026-12-03 10:59:38.724]     CKF_DIGEST                (0x000400)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_SHA224_HMAC (598):
+  min key length: 28
+  max key length: 512
+  flags (0x002800):
+
+[2026-12-03 10:59:38.724]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.724]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_SHA224_RSA_PKCS (70):
+  min key length: 512
+  max key length: 16384
+  flags (0x002800):
+
+[2026-12-03 10:59:38.724]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.724]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_SHA224_RSA_PKCS_PSS (71):
+  min key length: 512
+  max key length: 16384
+  flags (0x002800):
+
+[2026-12-03 10:59:38.724]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.724]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_SHA256 (592):
+  min key length: 0
+  max key length: 0
+  flags (0x000400):
+
+[2026-12-03 10:59:38.724]     CKF_DIGEST                (0x000400)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.724] Mechanism Info:
+  name: CKM_SHA256_HMAC (593):
+  min key length: 32
+  max key length: 512
+  flags (0x002800):
+
+[2026-12-03 10:59:38.724]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.724]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.724] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_SHA256_RSA_PKCS (64):
+  min key length: 512
+  max key length: 16384
+  flags (0x002800):
+
+[2026-12-03 10:59:38.725]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.725]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_SHA256_RSA_PKCS_PSS (67):
+  min key length: 512
+  max key length: 16384
+  flags (0x002800):
+
+[2026-12-03 10:59:38.725]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.725]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_SHA384 (608):
+  min key length: 0
+  max key length: 0
+  flags (0x000400):
+
+[2026-12-03 10:59:38.725]     CKF_DIGEST                (0x000400)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_SHA384_HMAC (609):
+  min key length: 48
+  max key length: 512
+  flags (0x002800):
+
+[2026-12-03 10:59:38.725]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.725]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_SHA384_RSA_PKCS (65):
+  min key length: 512
+  max key length: 16384
+  flags (0x002800):
+
+[2026-12-03 10:59:38.725]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.725]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_SHA384_RSA_PKCS_PSS (68):
+  min key length: 512
+  max key length: 16384
+  flags (0x002800):
+
+[2026-12-03 10:59:38.725]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.725]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_SHA512 (624):
+  min key length: 0
+  max key length: 0
+  flags (0x000400):
+
+[2026-12-03 10:59:38.725]     CKF_DIGEST                (0x000400)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_SHA512_HMAC (625):
+  min key length: 64
+  max key length: 512
+  flags (0x002800):
+
+[2026-12-03 10:59:38.725]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.725]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_SHA512_RSA_PKCS (66):
+  min key length: 512
+  max key length: 16384
+  flags (0x002800):
+
+[2026-12-03 10:59:38.725]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.725]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_SHA512_RSA_PKCS_PSS (69):
+  min key length: 512
+  max key length: 16384
+  flags (0x002800):
+
+[2026-12-03 10:59:38.725]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.725]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_SHA_1 (544):
+  min key length: 0
+  max key length: 0
+  flags (0x000400):
+
+[2026-12-03 10:59:38.725]     CKF_DIGEST                (0x000400)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_SHA_1_HMAC (545):
+  min key length: 20
+  max key length: 512
+  flags (0x002800):
+
+[2026-12-03 10:59:38.725]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.725]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.725]   No profiles specified
+
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:187] p11prov_GetSlotInfo(): Calling C_GetSlotInfo
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:215] p11prov_GetTokenInfo(): Calling C_GetTokenInfo
+[2026-12-03 10:59:38.725] [../src/session.c:126] p11prov_session_pool_init(): Creating new session pool
+[2026-12-03 10:59:38.725] [../src/provider.c:636] p11prov_ctx_cache_sessions(): cache_sessions = 5
+[2026-12-03 10:59:38.725] [../src/session.c:153] p11prov_session_pool_init(): New session pool 0x57a4aaf5d200 created
+[2026-12-03 10:59:38.725] [../src/obj/pool.c:24] p11prov_obj_pool_init(): Creating new object pool
+[2026-12-03 10:59:38.725] [../src/obj/pool.c:39] p11prov_obj_pool_init(): New object pool 0x57a4aaf5d260 created
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:244] p11prov_GetMechanismList(): Calling C_GetMechanismList
+[2026-12-03 10:59:38.725] [../src/slot.c:104] get_slot_mechanisms(): Slot(1) mechs found: 70
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:244] p11prov_GetMechanismList(): Calling C_GetMechanismList
+[2026-12-03 10:59:38.725] Slot Info:
+  ID: 1
+  Description:      [SoftHSM slot ID 0x1]
+  Manufacturer ID:  [SoftHSM project]
+  Flags (0x000001):
+
+[2026-12-03 10:59:38.725]     CKF_TOKEN_PRESENT         (0x000001)
+[2026-12-03 10:59:38.725]   Hardware Version: 2.6
+  Firmware Version: 2.6
+
+[2026-12-03 10:59:38.725] Token Info:
+  Label:            []
+  Manufacturer ID:  [SoftHSM project]
+  Model:            [SoftHSM v2]
+  Serial Number:    []
+  Flags (0xc00025):
+
+[2026-12-03 10:59:38.725]     CKF_RNG                             (0x000001)
+[2026-12-03 10:59:38.725]     CKF_LOGIN_REQUIRED                  (0x000004)
+[2026-12-03 10:59:38.725]     CKF_RESTORE_KEY_NOT_NEEDED          (0x000020)
+[2026-12-03 10:59:38.725]     CKF_SO_PIN_LOCKED                   (0x400000)
+[2026-12-03 10:59:38.725]     CKF_SO_PIN_TO_BE_CHANGED            (0x800000)
+[2026-12-03 10:59:38.725]   Session Count      Max:   0  Current: 18446744073709551615
+  R/W Session Count  Max:   0  Current: 18446744073709551615
+  Pin Len Range: 4-255
+  Public  Memory  Total: 18446744073709551615  Free: 18446744073709551615
+  Private Memory  Total: 18446744073709551615  Free: 18446744073709551615
+  Hardware Version: 2.6
+  Firmware Version: 2.6
+  UTC Time: [2026120307593800]
+
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_AES_CBC (4226):
+  min key length: 16
+  max key length: 32
+  flags (0x020300):
+
+[2026-12-03 10:59:38.725]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.725]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.725]     CKF_WRAP                  (0x020000)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_AES_CBC_ENCRYPT_DATA (4357):
+  min key length: 0
+  max key length: 0
+  flags (0x080000):
+
+[2026-12-03 10:59:38.725]     CKF_DERIVE                (0x080000)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_AES_CBC_PAD (4229):
+  min key length: 16
+  max key length: 32
+  flags (0x000300):
+
+[2026-12-03 10:59:38.725]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.725]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_AES_CMAC (4234):
+  min key length: 16
+  max key length: 32
+  flags (0x002800):
+
+[2026-12-03 10:59:38.725]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.725]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_AES_CTR (4230):
+  min key length: 16
+  max key length: 32
+  flags (0x000300):
+
+[2026-12-03 10:59:38.725]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.725]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_AES_ECB (4225):
+  min key length: 16
+  max key length: 32
+  flags (0x000300):
+
+[2026-12-03 10:59:38.725]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.725]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_AES_ECB_ENCRYPT_DATA (4356):
+  min key length: 0
+  max key length: 0
+  flags (0x080000):
+
+[2026-12-03 10:59:38.725]     CKF_DERIVE                (0x080000)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_AES_GCM (4231):
+  min key length: 16
+  max key length: 32
+  flags (0x000300):
+
+[2026-12-03 10:59:38.725]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.725]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_AES_KEY_GEN (4224):
+  min key length: 16
+  max key length: 32
+  flags (0x008000):
+
+[2026-12-03 10:59:38.725]     CKF_GENERATE              (0x008000)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_AES_KEY_WRAP (8457):
+  min key length: 16
+  max key length: 2147483648
+  flags (0x060000):
+
+[2026-12-03 10:59:38.725]     CKF_WRAP                  (0x020000)
+[2026-12-03 10:59:38.725]     CKF_UNWRAP                (0x040000)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_AES_KEY_WRAP_PAD (8458):
+  min key length: 1
+  max key length: 2147483648
+  flags (0x060000):
+
+[2026-12-03 10:59:38.725]     CKF_WRAP                  (0x020000)
+[2026-12-03 10:59:38.725]     CKF_UNWRAP                (0x040000)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_DES2_KEY_GEN (304):
+  min key length: 0
+  max key length: 0
+  flags (0x008000):
+
+[2026-12-03 10:59:38.725]     CKF_GENERATE              (0x008000)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_DES3_CBC (307):
+  min key length: 0
+  max key length: 0
+  flags (0x020300):
+
+[2026-12-03 10:59:38.725]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.725]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.725]     CKF_WRAP                  (0x020000)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_DES3_CBC_ENCRYPT_DATA (4355):
+  min key length: 0
+  max key length: 0
+  flags (0x080000):
+
+[2026-12-03 10:59:38.725]     CKF_DERIVE                (0x080000)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_DES3_CBC_PAD (310):
+  min key length: 0
+  max key length: 0
+  flags (0x000300):
+
+[2026-12-03 10:59:38.725]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.725]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_DES3_CMAC (312):
+  min key length: 0
+  max key length: 0
+  flags (0x002800):
+
+[2026-12-03 10:59:38.725]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.725]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_DES3_ECB (306):
+  min key length: 0
+  max key length: 0
+  flags (0x000300):
+
+[2026-12-03 10:59:38.725]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.725]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.725] Mechanism Info:
+  name: CKM_DES3_ECB_ENCRYPT_DATA (4354):
+  min key length: 0
+  max key length: 0
+  flags (0x080000):
+
+[2026-12-03 10:59:38.725]     CKF_DERIVE                (0x080000)
+[2026-12-03 10:59:38.725] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_DES3_KEY_GEN (305):
+  min key length: 0
+  max key length: 0
+  flags (0x008000):
+
+[2026-12-03 10:59:38.726]     CKF_GENERATE              (0x008000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_DES_CBC (290):
+  min key length: 0
+  max key length: 0
+  flags (0x020300):
+
+[2026-12-03 10:59:38.726]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.726]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.726]     CKF_WRAP                  (0x020000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_DES_CBC_ENCRYPT_DATA (4353):
+  min key length: 0
+  max key length: 0
+  flags (0x080000):
+
+[2026-12-03 10:59:38.726]     CKF_DERIVE                (0x080000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_DES_CBC_PAD (293):
+  min key length: 0
+  max key length: 0
+  flags (0x020300):
+
+[2026-12-03 10:59:38.726]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.726]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.726]     CKF_WRAP                  (0x020000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_DES_ECB (289):
+  min key length: 0
+  max key length: 0
+  flags (0x020300):
+
+[2026-12-03 10:59:38.726]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.726]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.726]     CKF_WRAP                  (0x020000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_DES_ECB_ENCRYPT_DATA (4352):
+  min key length: 0
+  max key length: 0
+  flags (0x080000):
+
+[2026-12-03 10:59:38.726]     CKF_DERIVE                (0x080000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_DES_KEY_GEN (288):
+  min key length: 0
+  max key length: 0
+  flags (0x008000):
+
+[2026-12-03 10:59:38.726]     CKF_GENERATE              (0x008000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_DH_PKCS_DERIVE (33):
+  min key length: 512
+  max key length: 10000
+  flags (0x080000):
+
+[2026-12-03 10:59:38.726]     CKF_DERIVE                (0x080000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_DH_PKCS_KEY_PAIR_GEN (32):
+  min key length: 512
+  max key length: 10000
+  flags (0x010000):
+
+[2026-12-03 10:59:38.726]     CKF_GENERATE_KEY_PAIR     (0x010000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_DH_PKCS_PARAMETER_GEN (8193):
+  min key length: 512
+  max key length: 10000
+  flags (0x008000):
+
+[2026-12-03 10:59:38.726]     CKF_GENERATE              (0x008000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_DSA (17):
+  min key length: 512
+  max key length: 1024
+  flags (0x002800):
+
+[2026-12-03 10:59:38.726]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.726]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_DSA_KEY_PAIR_GEN (16):
+  min key length: 512
+  max key length: 1024
+  flags (0x010000):
+
+[2026-12-03 10:59:38.726]     CKF_GENERATE_KEY_PAIR     (0x010000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_DSA_PARAMETER_GEN (8192):
+  min key length: 512
+  max key length: 1024
+  flags (0x008000):
+
+[2026-12-03 10:59:38.726]     CKF_GENERATE              (0x008000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_DSA_SHA1 (18):
+  min key length: 512
+  max key length: 1024
+  flags (0x002800):
+
+[2026-12-03 10:59:38.726]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.726]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_DSA_SHA224 (19):
+  min key length: 512
+  max key length: 1024
+  flags (0x002800):
+
+[2026-12-03 10:59:38.726]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.726]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_DSA_SHA256 (20):
+  min key length: 512
+  max key length: 1024
+  flags (0x002800):
+
+[2026-12-03 10:59:38.726]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.726]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_DSA_SHA384 (21):
+  min key length: 512
+  max key length: 1024
+  flags (0x002800):
+
+[2026-12-03 10:59:38.726]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.726]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_DSA_SHA512 (22):
+  min key length: 512
+  max key length: 1024
+  flags (0x002800):
+
+[2026-12-03 10:59:38.726]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.726]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_ECDH1_DERIVE (4176):
+  min key length: 112
+  max key length: 521
+  flags (0x080000):
+
+[2026-12-03 10:59:38.726]     CKF_DERIVE                (0x080000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_ECDSA (4161):
+  min key length: 112
+  max key length: 521
+  flags (0x1902800):
+
+[2026-12-03 10:59:38.726]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.726]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.726]     CKF_EC_F_P                (0x100000)
+[2026-12-03 10:59:38.726]     CKF_EC_OID                (0x800000)
+[2026-12-03 10:59:38.726]     CKF_EC_UNCOMPRESS         (0x1000000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_EC_EDWARDS_KEY_PAIR_GEN (4181):
+  min key length: 256
+  max key length: 456
+  flags (0x010000):
+
+[2026-12-03 10:59:38.726]     CKF_GENERATE_KEY_PAIR     (0x010000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_EC_KEY_PAIR_GEN (4160):
+  min key length: 112
+  max key length: 521
+  flags (0x1910000):
+
+[2026-12-03 10:59:38.726]     CKF_GENERATE_KEY_PAIR     (0x010000)
+[2026-12-03 10:59:38.726]     CKF_EC_F_P                (0x100000)
+[2026-12-03 10:59:38.726]     CKF_EC_OID                (0x800000)
+[2026-12-03 10:59:38.726]     CKF_EC_UNCOMPRESS         (0x1000000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_EDDSA (4183):
+  min key length: 256
+  max key length: 456
+  flags (0x002800):
+
+[2026-12-03 10:59:38.726]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.726]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_GENERIC_SECRET_KEY_GEN (848):
+  min key length: 1
+  max key length: 2147483648
+  flags (0x008000):
+
+[2026-12-03 10:59:38.726]     CKF_GENERATE              (0x008000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_MD5 (528):
+  min key length: 0
+  max key length: 0
+  flags (0x000400):
+
+[2026-12-03 10:59:38.726]     CKF_DIGEST                (0x000400)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_MD5_HMAC (529):
+  min key length: 16
+  max key length: 512
+  flags (0x002800):
+
+[2026-12-03 10:59:38.726]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.726]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_MD5_RSA_PKCS (5):
+  min key length: 512
+  max key length: 16384
+  flags (0x002800):
+
+[2026-12-03 10:59:38.726]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.726]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_RSA_PKCS (1):
+  min key length: 512
+  max key length: 16384
+  flags (0x062b00):
+
+[2026-12-03 10:59:38.726]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.726]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.726]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.726]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.726]     CKF_WRAP                  (0x020000)
+[2026-12-03 10:59:38.726]     CKF_UNWRAP                (0x040000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_RSA_PKCS_KEY_PAIR_GEN (0):
+  min key length: 512
+  max key length: 16384
+  flags (0x010000):
+
+[2026-12-03 10:59:38.726]     CKF_GENERATE_KEY_PAIR     (0x010000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_RSA_PKCS_OAEP (9):
+  min key length: 512
+  max key length: 16384
+  flags (0x060300):
+
+[2026-12-03 10:59:38.726]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.726]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.726]     CKF_WRAP                  (0x020000)
+[2026-12-03 10:59:38.726]     CKF_UNWRAP                (0x040000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_RSA_PKCS_PSS (13):
+  min key length: 512
+  max key length: 16384
+  flags (0x002800):
+
+[2026-12-03 10:59:38.726]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.726]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_RSA_X_509 (3):
+  min key length: 512
+  max key length: 16384
+  flags (0x002b00):
+
+[2026-12-03 10:59:38.726]     CKF_ENCRYPT               (0x000100)
+[2026-12-03 10:59:38.726]     CKF_DECRYPT               (0x000200)
+[2026-12-03 10:59:38.726]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.726]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_SHA1_RSA_PKCS (6):
+  min key length: 512
+  max key length: 16384
+  flags (0x002800):
+
+[2026-12-03 10:59:38.726]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.726]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_SHA1_RSA_PKCS_PSS (14):
+  min key length: 512
+  max key length: 16384
+  flags (0x002800):
+
+[2026-12-03 10:59:38.726]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.726]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.726] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.726] Mechanism Info:
+  name: CKM_SHA224 (597):
+  min key length: 0
+  max key length: 0
+  flags (0x000400):
+
+[2026-12-03 10:59:38.726]     CKF_DIGEST                (0x000400)
+[2026-12-03 10:59:38.727] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.727] Mechanism Info:
+  name: CKM_SHA224_HMAC (598):
+  min key length: 28
+  max key length: 512
+  flags (0x002800):
+
+[2026-12-03 10:59:38.727]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.727]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.727] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.727] Mechanism Info:
+  name: CKM_SHA224_RSA_PKCS (70):
+  min key length: 512
+  max key length: 16384
+  flags (0x002800):
+
+[2026-12-03 10:59:38.727]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.727]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.727] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.727] Mechanism Info:
+  name: CKM_SHA224_RSA_PKCS_PSS (71):
+  min key length: 512
+  max key length: 16384
+  flags (0x002800):
+
+[2026-12-03 10:59:38.727]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.727]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.727] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.727] Mechanism Info:
+  name: CKM_SHA256 (592):
+  min key length: 0
+  max key length: 0
+  flags (0x000400):
+
+[2026-12-03 10:59:38.727]     CKF_DIGEST                (0x000400)
+[2026-12-03 10:59:38.727] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.727] Mechanism Info:
+  name: CKM_SHA256_HMAC (593):
+  min key length: 32
+  max key length: 512
+  flags (0x002800):
+
+[2026-12-03 10:59:38.727]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.727]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.727] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.727] Mechanism Info:
+  name: CKM_SHA256_RSA_PKCS (64):
+  min key length: 512
+  max key length: 16384
+  flags (0x002800):
+
+[2026-12-03 10:59:38.727]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.727]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.727] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.727] Mechanism Info:
+  name: CKM_SHA256_RSA_PKCS_PSS (67):
+  min key length: 512
+  max key length: 16384
+  flags (0x002800):
+
+[2026-12-03 10:59:38.727]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.727]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.727] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.727] Mechanism Info:
+  name: CKM_SHA384 (608):
+  min key length: 0
+  max key length: 0
+  flags (0x000400):
+
+[2026-12-03 10:59:38.727]     CKF_DIGEST                (0x000400)
+[2026-12-03 10:59:38.727] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.727] Mechanism Info:
+  name: CKM_SHA384_HMAC (609):
+  min key length: 48
+  max key length: 512
+  flags (0x002800):
+
+[2026-12-03 10:59:38.727]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.727]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.727] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.727] Mechanism Info:
+  name: CKM_SHA384_RSA_PKCS (65):
+  min key length: 512
+  max key length: 16384
+  flags (0x002800):
+
+[2026-12-03 10:59:38.727]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.727]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.727] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.727] Mechanism Info:
+  name: CKM_SHA384_RSA_PKCS_PSS (68):
+  min key length: 512
+  max key length: 16384
+  flags (0x002800):
+
+[2026-12-03 10:59:38.727]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.727]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.727] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.727] Mechanism Info:
+  name: CKM_SHA512 (624):
+  min key length: 0
+  max key length: 0
+  flags (0x000400):
+
+[2026-12-03 10:59:38.727]     CKF_DIGEST                (0x000400)
+[2026-12-03 10:59:38.727] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.727] Mechanism Info:
+  name: CKM_SHA512_HMAC (625):
+  min key length: 64
+  max key length: 512
+  flags (0x002800):
+
+[2026-12-03 10:59:38.727]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.727]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.727] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.727] Mechanism Info:
+  name: CKM_SHA512_RSA_PKCS (66):
+  min key length: 512
+  max key length: 16384
+  flags (0x002800):
+
+[2026-12-03 10:59:38.727]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.727]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.727] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.727] Mechanism Info:
+  name: CKM_SHA512_RSA_PKCS_PSS (69):
+  min key length: 512
+  max key length: 16384
+  flags (0x002800):
+
+[2026-12-03 10:59:38.727]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.727]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.727] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.727] Mechanism Info:
+  name: CKM_SHA_1 (544):
+  min key length: 0
+  max key length: 0
+  flags (0x000400):
+
+[2026-12-03 10:59:38.727]     CKF_DIGEST                (0x000400)
+[2026-12-03 10:59:38.727] [../src/interface.gen.c:273] p11prov_GetMechanismInfo(): Calling C_GetMechanismInfo
+[2026-12-03 10:59:38.727] Mechanism Info:
+  name: CKM_SHA_1_HMAC (545):
+  min key length: 20
+  max key length: 512
+  flags (0x002800):
+
+[2026-12-03 10:59:38.727]     CKF_SIGN                  (0x000800)
+[2026-12-03 10:59:38.727]     CKF_VERIFY                (0x002000)
+[2026-12-03 10:59:38.727]   No profiles specified
+
+[2026-12-03 10:59:38.727] [../src/random.c:85] p11prov_rand_generate(): rand: generate (add bytes: 0)
+[2026-12-03 10:59:38.727] [../src/session.c:980] p11prov_get_session(): Get session on slot 18446744073709551615, reqlogin=false, rw=false
+[2026-12-03 10:59:38.727] [../src/session.c:1014] p11prov_get_session(): cycle through available slots
+[2026-12-03 10:59:38.727] [../src/session.c:666] check_slot(): Checking Slot id=1013443051, uri=(nil), mechtype=ffffffffffffffff, rw=false)
+[2026-12-03 10:59:38.727] [../src/provider.c:618] p11prov_ctx_login_behavior(): login_behavior = 0
+[2026-12-03 10:59:38.727] [../src/session.c:1051] p11prov_get_session(): Found a slot 1013443051
+[2026-12-03 10:59:38.727] [../src/session.c:275] session_new(): Creating new P11PROV_SESSION session on pool 0x57a4aaf5cd10
+[2026-12-03 10:59:38.727] [../src/session.c:309] session_new(): Total sessions: 1
+[2026-12-03 10:59:38.727] [../src/session.c:333] session_check(): Checked session 0 handle invalid
+[2026-12-03 10:59:38.727] [../src/interface.gen.c:302] p11prov_OpenSession(): Calling C_OpenSession
+[2026-12-03 10:59:38.727] [../src/session.c:81] token_session_open(): C_OpenSession ret:0 (session: 1)
+[2026-12-03 10:59:38.727] [../src/interface.gen.c:357] p11prov_GetSessionInfo(): Calling C_GetSessionInfo
+[2026-12-03 10:59:38.727] [../src/interface.gen.c:1377] p11prov_GenerateRandom(): Calling C_GenerateRandom
+[2026-12-03 10:59:38.727] [../src/util.c:574] p11prov_parse_uri(): ctx=0x57a4aaef9d90 uri=pkcs11:token=scratch?pin-source=file:/home/maxitac/Documents/PKI/pki-lab/secrets/scratch.pin)
+[2026-12-03 10:59:38.727] [../src/util.c:380] parse_utf8str(): String [scratch] -> [scratch]
+[2026-12-03 10:59:38.727] [../src/util.c:306] get_pin_file(): Failed to get pin from /home/maxitac/Documents/PKI/pki-lab/secrets/scratch.pin (0)
+[2026-12-03 10:59:38.727] [../src/store.c:35] p11prov_store_ctx_free(): store ctx free (0x57a4aaf5de80)
+[2026-12-03 10:59:38.728] [../src/session.c:163] p11prov_session_pool_free(): Freeing session pool 0x57a4aaf5cd10
+[2026-12-03 10:59:38.728] [../src/session.c:369] session_free(): Session Free 0x57a4aaf5d500
+[2026-12-03 10:59:38.728] [../src/session.c:110] token_session_close(): Closing session 1
+[2026-12-03 10:59:38.728] [../src/interface.gen.c:329] p11prov_CloseSession(): Calling C_CloseSession
