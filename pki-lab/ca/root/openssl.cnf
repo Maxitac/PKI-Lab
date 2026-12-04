@@ -1,0 +1,32 @@
+openssl_conf = openssl_init
+
+[openssl_init]
+providers = provider_sect
+
+[provider_sect]
+default = default_sect
+pkcs11 = pkcs11_sect
+
+[default_sect]
+activate = 1
+
+[pkcs11_sect]
+module = /usr/lib/x86_64-linux-gnu/ossl-modules/pkcs11.so
+pkcs11-module-path = /usr/lib/x86_64-linux-gnu/softhsm/libsofthsm2.so
+activate = 1
+
+[req]
+distinguished_name = dn
+prompt = no
+string_mask = utf8only
+default_md = sha384
+x509_extensions = v3_root_ca
+
+[dn]
+O = PKI Lab
+CN = PKI Lab Root CA
+
+[v3_root_ca]
+basicConstraints = critical, CA:TRUE, pathlen:1
+keyUsage = critical, keyCertSign, cRLSign
+subjectKeyIdentifier = hash
