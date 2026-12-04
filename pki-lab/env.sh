@@ -1,6 +1,7 @@
-# source me from the pki-lab directory:  source env.sh
+# usage (from pki-lab):  source env.sh [scratch|root|issuing]
 export LAB="$PWD"
 export P11=/usr/lib/x86_64-linux-gnu/softhsm/libsofthsm2.so
-export SOFTHSM2_CONF="$LAB/conf/scratch.softhsm2.conf"
 export OPENSSL_CONF="$LAB/conf/openssl-p11.cnf"
-echo "pki-lab env active: $LAB"
+export HSM="${1:-scratch}"
+export SOFTHSM2_CONF="$LAB/conf/$HSM.softhsm2.conf"
+echo "env: LAB=$LAB  token set=$HSM"
