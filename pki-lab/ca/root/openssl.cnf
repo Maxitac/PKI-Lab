@@ -30,3 +30,32 @@ CN = PKI Lab Root CA
 basicConstraints = critical, CA:TRUE, pathlen:1
 keyUsage = critical, keyCertSign, cRLSign
 subjectKeyIdentifier = hash
+
+[ca]
+default_ca = CA_root
+
+[CA_root]
+dir              = $ENV::LAB/ca/root
+database         = $dir/db/index.txt
+new_certs_dir    = $dir/newcerts
+certificate      = $ENV::LAB/certs/root.crt
+crlnumber        = $dir/db/crlnumber
+rand_serial      = yes
+default_md       = sha384
+default_days     = 1825
+default_crl_days = 365
+policy           = policy_match
+unique_subject   = no
+copy_extensions  = none
+
+[policy_match]
+organizationName = match
+commonName       = supplied
+
+[v3_issuing_ca]
+basicConstraints       = critical, CA:TRUE, pathlen:0
+keyUsage               = critical, keyCertSign, cRLSign
+subjectKeyIdentifier   = hash
+authorityKeyIdentifier = keyid:always
+crlDistributionPoints  = URI:http://localhost:8080/root.crl
+authorityInfoAccess    = caIssuers;URI:http://localhost:8080/root.crt
