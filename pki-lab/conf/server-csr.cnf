@@ -1,0 +1,13 @@
+[req]
+distinguished_name = dn
+prompt             = no
+string_mask        = utf8only
+default_md         = sha256
+req_extensions     = v3_req
+
+[dn]
+O  = PKI Lab
+CN = localhost
+
+[v3_req]
+subjectAltName = DNS:localhost, IP:127.0.0.1, IP:::1

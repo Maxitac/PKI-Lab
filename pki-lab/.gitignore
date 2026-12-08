@@ -1,3 +1,5 @@
 tokens/
 secrets/
 p11prov.log
+server/
+*.key
