@@ -3,3 +3,6 @@ secrets/
 p11prov.log
 server/
 *.key
+disaster-*/
+restore-*/
+verify.log

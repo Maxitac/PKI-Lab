@@ -32,3 +32,24 @@
 - Config tidy: duplicate private_key / crl_extensions / [crl_ext] lines removed from the Root and Issuing configs.
 - Expiry dates to watch: Issuing CRL 2027-01-07, server cert 2027-03-08, Root CRL 2027-12-08.
 - Note: the published pub/issuing.crl predates one extra CRL number consumed by the expiry test.
+
+## 2026-12-10: Backup, disaster and restore (Phase 6)
+- Backup: pki-backup-20261210T075234Z.tar.gpg, SHA-256 1c7cc122cb19c61463a592f1c5d03fe5a7435ea53aeac253f1aa33358751ebeb, 19877 bytes. gpg symmetric AES-256 over a tar of tokens/, ca/ (configs, ledgers, issued certs), certs/, pub/, docs/, conf/, scripts/ and env.sh. PIN files and server keys are excluded. The unencrypted tar is deleted by the script.
+- Baseline recorded before the drill:
+  - root-ca token serial e6a4c0beccd7d15e, public key SHA-256 3298292acad62bd9b07aac105c04c06956c46b807439277dd6772ab58f529850
+  - issuing-ca token serial bf99da12350f4397, public key SHA-256 15763ab48b2553ab66ce30f29b2fed62ed23797caef0660c6f88dc682e29e8e6
+- Disaster (2026-12-10 07:54:49Z): tokens and ledgers MOVED aside, never deleted. The CA was unusable: no slot found for root-ca.
+- Restore into a fresh directory: checksum verified, decrypted, token paths rewritten, user PINs entered at prompts.
+- Drill history:
+  1. Restore with typed PINs failed (CKR_PIN_INCORRECT): the password-manager entries did not match the real PINs.
+  2. SO-PIN recovery demonstrated on a throwaway copy: the SO PIN set a new user PIN and the keys survived. In SoftHSM the SO PIN is effectively equivalent to user access, so protect it equally.
+  3. Restore with the original PIN files (backup proven in isolation): 16/16 checks passed.
+  4. Restore with typed PINs again: 12/16. Signing, CRLs and issuance passed, but the pkcs11-tool steps failed. Each entry carried one extra non-hex character, which the OpenSSL provider tolerated and pkcs11-tool did not.
+  5. After cleaning the entries (32 bytes each) and with restore.sh now printing the byte count of each PIN entered: 16/16 checks passed.
+- Final proof (16/16): token serials match the baseline; both restored public keys match the ORIGINAL root.crt and issuing.crt; keys still non-extractable; restored keys sign and the signatures verify against the original certificates; the restored Issuing ledger produced a CRL with 3 revoked entries; both new CRLs verify against the original chain; the good certificate validates and the revoked one is rejected; the restored Issuing CA issued a new certificate that validates. These test writes happened inside the restore directory only.
+- Credentials verified against the password manager: root and issuing user PINs (by restore), root and issuing SO PINs, and the gpg passphrase.
+- Originals checked after the drill: baseline diff clean, tokens intact.
+- Off-machine copy of archive and .sha256: offsite, checksum verified there.
+- Operational reminders: both CRLs expire (Issuing 2027-01-07, Root 2027-12-08), so regenerate and republish after any restore; server certificate expires 2027-03-08.
+- Known deviations: keys carry usage flags beyond sign (harmless for ECDSA); openssl commands using the pkcs11 provider exit 139 at shutdown (SoftHSM crash in C_CloseSession), so scripts judge by output.
+- Real HSMs differ: backup is usually wrapped-key export or paired devices, not a file copy.
