@@ -39,6 +39,7 @@ rand_serial      = yes
 default_md       = sha384
 default_days     = 90
 default_crl_days = 30
+crl_extensions   = crl_ext
 policy           = policy_leaf
 unique_subject   = no
 copy_extensions  = copy
@@ -56,3 +57,6 @@ subjectKeyIdentifier   = hash
 authorityKeyIdentifier = keyid:always
 crlDistributionPoints  = URI:http://localhost:8080/issuing.crl
 authorityInfoAccess    = caIssuers;URI:http://localhost:8080/issuing.crt
+
+[crl_ext]
+authorityKeyIdentifier = keyid:always

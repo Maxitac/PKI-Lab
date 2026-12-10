@@ -39,11 +39,13 @@ dir              = $ENV::LAB/ca/root
 database         = $dir/db/index.txt
 new_certs_dir    = $dir/newcerts
 certificate      = $ENV::LAB/certs/root.crt
+private_key       = pkcs11:token=root-ca;object=root-key;type=private?pin-source=file:$ENV::LAB/secrets/root.user.pin
 crlnumber        = $dir/db/crlnumber
 rand_serial      = yes
 default_md       = sha384
 default_days     = 1825
 default_crl_days = 365
+crl_extensions   = crl_ext
 policy           = policy_match
 unique_subject   = no
 copy_extensions  = none
@@ -59,3 +61,6 @@ subjectKeyIdentifier   = hash
 authorityKeyIdentifier = keyid:always
 crlDistributionPoints  = URI:http://localhost:8080/root.crl
 authorityInfoAccess    = caIssuers;URI:http://localhost:8080/root.crt
+
+[crl_ext]
+authorityKeyIdentifier = keyid:always

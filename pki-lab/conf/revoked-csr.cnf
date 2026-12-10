@@ -1,0 +1,11 @@
+[req]
+distinguished_name = dn
+prompt             = no
+string_mask        = utf8only
+default_md         = sha256
+req_extensions     = v3_req
+[dn]
+O  = PKI Lab
+CN = revoked.localhost
+[v3_req]
+subjectAltName = DNS:revoked.localhost
